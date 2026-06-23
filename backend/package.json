@@ -1,0 +1,22 @@
+{
+  "name": "hotel-backend",
+  "version": "1.0.0",
+  "description": "REST API for Room / Customer / Reservation management (CRUD) with Redis cache and RabbitMQ events",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "consumer": "node src/consumers/reservationConsumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0",
+    "redis": "^4.6.14"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
